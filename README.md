@@ -282,8 +282,6 @@ npm run dev
 ## การ Deploy บน PROEN Cloud
 
 ```bash
-# SSH เข้า Server
-ssh root@210.246.202.123
 
 # Deploy / Update
 cd /opt/vocalsync
@@ -295,8 +293,6 @@ systemctl reload nginx
 # ตรวจสอบ
 curl http://localhost:8000/api/health
 ```
-
-**URL Production:** http://210.246.202.123
 
 ---
 
@@ -325,17 +321,6 @@ NEXT_PUBLIC_API_URL=/api/v1
 
 ---
 
-## Demo Credentials
-
-| Username | Password | Role |
-|---|---|---|
-| `admin` | `admin` | Admin — เข้าได้ทุกเมนู |
-| `a.suriya` | `vocal2026` | Member |
-| `m.thompson` | `vocal2026` | Member |
-
-> ⚠️ เปลี่ยนรหัสผ่านก่อนใช้งานจริง
-
----
 
 ## Branch Strategy
 
@@ -372,17 +357,7 @@ main      ← Production (PROEN Cloud ใช้ branch นี้)
 
 ---
 
-## ไฟล์ Documentation
 
-| ไฟล์ | รายละเอียด |
-|---|---|
-| `docs/ProVocalSync_v01.MD` | Project Summary |
-| `Transfer/HostProen.md` | โครงสร้างบน PROEN Cloud |
-| `Transfer/LocationServer.md` | Path ไฟล์บน Server |
-| `Transfer/StartStopCloud.md` | วิธีเปิด/ปิด Services |
-| `Transfer/MoveLog13056901.md` | Log การ Deploy ครั้งแรก |
-
----
 
 *จัดทำโดย: VocalSync Team*  
 *วันที่: 25 พฤษภาคม 2569*  
