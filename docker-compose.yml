@@ -1,0 +1,16 @@
+services:
+  api:
+    build: ./api
+    container_name: vocalsync-api
+    restart: unless-stopped
+    env_file: ./api/.env
+    network_mode: "host"
+
+  web:
+    build: ./web
+    container_name: vocalsync-web
+    restart: unless-stopped
+    env_file: ./web/.env.local
+    network_mode: "host"
+    depends_on:
+      - api
